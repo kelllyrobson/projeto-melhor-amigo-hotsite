@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria - Petshop Melhor Amigo</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Melhor Amigo</h1>
+            <p class="slogan">Cuidando do seu pet com amor e carinho</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="galeria.html">Galeria</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <h2>Nossos Clientes Felizes</h2>
+        <p>Veja alguns dos adoráveis clientes que já passaram pelo nosso petshop.</p>
+        
+        <div class="galeria-container">
+            <div class="galeria-item">
+                <img src="images/pet1.jpg" alt="Cachorro feliz" data-desc="Bob - Golden Retriever">
+                <div class="galeria-desc">Bob - Golden Retriever</div>
+            </div>
+            <div class="galeria-item">
+                <img src="images/pet2.jpg" alt="Gato relaxado" data-desc="Mingau - Persa">
+                <div class="galeria-desc">Mingau - Persa</div>
+            </div>
+            <div class="galeria-item">
+                <img src="images/pet3.jpg" alt="Cachorro tosado" data-desc="Rex - Poodle">
+                <div class="galeria-desc">Rex - Poodle</div>
+            </div>
+            <div class="galeria-item">
+                <img src="images/pet4.jpg" alt="Gato brincando" data-desc="Luna - Siamês">
+                <div class="galeria-desc">Luna - Siamês</div>
+            </div>
+            <div class="galeria-item">
+                <img src="images/pet5.jpg" alt="Cachorro filhote" data-desc="Thor - Labrador">
+                <div class="galeria-desc">Thor - Labrador</div>
+            </div>
+            <div class="galeria-item">
+                <img src="images/pet6.jpg" alt="Gato filhote" data-desc="Bela - Maine Coon">
+                <div class="galeria-desc">Bela - Maine Coon</div>
+            </div>
+        </div>
+
+        <!-- Modal para visualização ampliada -->
+        <div id="modal-galeria" class="modal">
+            <span class="close">&times;</span>
+            <img class="modal-content" id="img-modal">
+            <div id="caption"></div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Petshop Melhor Amigo. Todos os direitos reservados.</p>
+            <div class="footer-contato">
+                <p>Telefone: (31) 9955-5599</p>
+                <p>Email: melhoramigo@gmail.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/galeria.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
